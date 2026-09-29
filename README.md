@@ -6,7 +6,7 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| [《答案》](https://7832782.github.io/shu/) | 120 章的长篇小说，VitePress 搭的在线阅读站 |
+| [《答案》](https://7832782.github.io/daan-site/) | 120 章的长篇小说，VitePress 搭的在线阅读站 |
 | [RunBeat](https://github.com/7832782/runbeat) | 音频 BPM 检测、节拍对齐与混音工具 |
 | [高中数学百科](https://7832782.github.io/math-encyclopedia/) | Quartz 搭建的知识库站点 |
 | [个人主页](https://7832782.github.io/) | 单文件静态页 |
