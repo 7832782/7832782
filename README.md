@@ -1,6 +1,6 @@
-## 你好，我是廖钟恺
+## 你好，我是 Zhongkai Liao
 
-深圳大学生物医学工程 2024 级，算法竞赛选手。主力 C++ 和 Python，业余做音频工具和静态站点。
+生物医学工程本科在读。主力 C++ 和 Python，业余做音频工具和静态站点。
 
 ### 在做的事
 
@@ -16,4 +16,4 @@ C++ / Python / Django / Qt6 / VitePress / Quartz / Git
 
 ### 联系
 
-学校邮箱：2024221229@mails.szu.edu.cn
+开 Issue 就行，我会看。
